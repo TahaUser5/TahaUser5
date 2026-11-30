@@ -1,0 +1,37 @@
+# Save this file as .github/workflows/metrics.yml in your TahaUser5/TahaUser5 repository.
+#
+# What it does: once a day it generates github-metrics.svg (header, activity, community,
+# repositories) with lowlighter/metrics and commits it to the repo. The README then shows it.
+#
+# One-time setup:
+#   1. Follow the token instructions in the lowlighter/metrics README (create a personal
+#      access token with the scopes it lists) and save it as a repository secret named
+#      METRICS_TOKEN: repo Settings -> Secrets and variables -> Actions -> New repository secret.
+#   2. Commit this file, then run it once: Actions tab -> Metrics -> Run workflow.
+#   3. When github-metrics.svg appears in the repo, remove the comment wrapper around the
+#      <img src="./github-metrics.svg"> block in README.md.
+#
+# Security note: "@latest" follows the newest release. Once it works, consider pinning to a
+# specific released version (check the metrics repo's releases) so a bad update cannot break
+# or tamper with your profile.
+
+name: Metrics
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate metrics
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: github-metrics.svg
+          base: header, activity, community, repositories
