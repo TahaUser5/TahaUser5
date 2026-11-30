@@ -1,13 +1,11 @@
 <div align="center">
 
-<a href="https://tahatanvir-dev.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1100&color=7C3AED&center=true&vCenter=true&width=760&height=60&lines=AI+Application+Engineer;RAG+%C2%B7+Evals+%C2%B7+Agents;Full-stack+%C2%B7+React+%C2%B7+Next.js+%C2%B7+FastAPI;Building+AI+that+works+in+production" alt="Taha Tanvir: AI Application Engineer" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="Taha Tanvir, AI Application Engineer" width="900">
+</picture>
 
-# Taha Tanvir
-
-**AI Application Engineer · Full-Stack Developer**
-MPhil Artificial Intelligence, PUCIT (University of the Punjab) · Lahore, Pakistan
+<sub>MPhil Artificial Intelligence, PUCIT (University of the Punjab) · Lahore, Pakistan</sub>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-tahatanvir--dev.vercel.app-7C3AED?style=flat-square&logo=vercel&logoColor=white)](https://tahatanvir-dev.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-tahatanvir-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/tahatanvir)
@@ -29,11 +27,23 @@ experience : Web Developer Intern (Full-Stack & AI), CodeCelix, remote, Jul-Oct 
 available  : AI Application Engineer / Full-Stack roles, remote or Lahore
 ```
 
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" alt="Key numbers: 0.91 faithfulness, +47% CLIP-I fidelity, 3 team projects, MPhil in AI" width="900">
+</picture>
+</div>
+
 ---
 
 ## `> ls flagship/`
 
 ### RAG Reliability Case Study
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
+  <img src="assets/pipeline-light.svg" alt="RAG pipeline: query, hybrid retrieval, rerank, generate, evaluate" width="900">
+</picture>
 
 Hybrid retrieval (Pinecone dense + BM25 sparse) with Cohere reranking and Groq generation, deployed with FastAPI and Docker. I evaluated it with a Ragas harness that uses an **independent judge model**, to remove self-grading bias, and then diagnosed the failure modes.
 
